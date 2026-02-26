@@ -1,0 +1,47 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+}
+
+header {
+    background: #ff3d2c;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 80px;
+}
+
+h1 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 50px;
+}
+
+h2 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 40px;
+}
+
+p {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 30px;
+}
+
+button {
+    padding: 12px 25px;
+    margin: 10px;
+    font-size: 30px;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    background: #ff3d2c;
+    color: white;
+    transition: 0.3s;
+    font-family: 'Bebas Neue', sans-serif;
+}
+
+button:hover {
+    background: #ff3d2c;
+    color: #111;
+    box-shadow: 0 0 15px #ff3d2c;
+}

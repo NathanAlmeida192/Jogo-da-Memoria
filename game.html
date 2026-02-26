@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Rainbow Six Memory</title>
+    <link rel="stylesheet" href="game.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <h1>Rainbow Six Memory</h1>
+    <div id="timer">Tempo: 0s</div>
+</header>
+
+<div class="scoreboard" id="scoreboard" style="display:none;">
+    <p>Jogador 1: <span id="p1">0</span></p>
+    <p>Jogador 2: <span id="p2">0</span></p>
+    <p>Vez de: <span id="turn">1</span></p>
+</div>
+
+<button id="startBtn">Iniciar</button>
+
+<div class="grid" id="game"></div>
+
+<div class="win-screen" id="winScreen">
+    <div class="win-box">
+        <h2 id="winMessage">Você venceu!</h2>
+        <p>Tempo: <span id="finalTime"></span></p>
+        <p>Recorde: <span id="recordTime"></span></p>
+        <button id="restartBtn">Jogar novamente</button>
+        <button onclick="goHome()">Voltar à Home</button>
+    </div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Rainbow Six Memory</title>
+    <link rel="stylesheet" href="home.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <h1>Rainbow Six - Jogo da Memória</h1>
+</header>
+
+<section class="history">
+    <h2>Sobre os Operadores</h2>
+    <p>
+        Os operadores são agentes de elite treinados para missões táticas.<br>
+        Cada um possui habilidades únicas que fazem a diferença no campo de batalha.
+    </p>
+</section>
+
+<section class="menu">
+    <h2>Dificuldade</h2>
+
+    <button onclick="startGame('easy')">Fácil (4x4)</button>
+    <button onclick="startGame('medium')">Médio (4x3)</button>
+    <button onclick="startGame('hard')">Difícil (6x3)</button>
+
+    <h2>Modo</h2>
+
+    <button onclick="setMode('single')">Single Player</button>
+    <button onclick="setMode('multi')">Multiplayer Local</button>
+</section>
+
+<script src="home.js"></script>
+</body>
+</html>
